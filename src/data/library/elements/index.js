@@ -8,6 +8,7 @@ import { navigationDef } from './navigation.js'
 import { mediaDef, imageElementDef } from './media.js'
 import { dataDisplayDef } from './data-display.js'
 import { overlaysDef } from './overlays.js'
+import { microInteractionsDef } from './micro-interactions.js'
 
 export const elementDefsByCategory = {
   layout: layoutDefs,
@@ -20,6 +21,7 @@ export const elementDefsByCategory = {
   media: [imageElementDef, mediaDef],
   'data-display': [dataDisplayDef],
   overlays: [overlaysDef],
+  'micro-interactions': [microInteractionsDef],
 }
 
 export const elementCategories = Object.entries(elementDefsByCategory).map(([id, items]) => ({ id, items }))

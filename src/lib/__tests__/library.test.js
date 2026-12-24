@@ -19,11 +19,11 @@ describe('library integrity', () => {
     expect(new Set(ids).size).toBe(ids.length)
   })
 
-  it('has 19 section families and 10 element categories', () => {
-    expect(SECTION_DEFS).toHaveLength(19)
+  it('has 20 section families and 11 element categories', () => {
+    expect(SECTION_DEFS).toHaveLength(20)
     expect(ELEMENT_DEFS.length).toBeGreaterThan(0)
-    expect(ELEMENT_CATEGORIES).toHaveLength(10)
-    expect(getElementCategoryEntries()).toHaveLength(10)
+    expect(ELEMENT_CATEGORIES).toHaveLength(11)
+    expect(getElementCategoryEntries()).toHaveLength(11)
   })
 
   it('has unique variant ids and non-empty html for every block', () => {
@@ -77,13 +77,13 @@ describe('library integrity', () => {
   it('exposes the planned tile counts', () => {
     const counts = getAllTileCount()
     console.log('library counts:', counts)
-    expect(counts.sectionCount).toBe(106)
-    expect(counts.elementCount).toBeGreaterThanOrEqual(112)
+    expect(counts.sectionCount).toBe(119)
+    expect(counts.elementCount).toBeGreaterThanOrEqual(127)
   })
 
   it('builds palette entries with unique tile keys and resolvable lookups', () => {
     const entries = getSectionEntries()
-    expect(entries).toHaveLength(19)
+    expect(entries).toHaveLength(20)
     const keys = [
       ...entries.flatMap((e) => e.tiles.map((t) => t.key)),
       ...getElementCategoryEntries().flatMap((c) => c.tiles.map((t) => t.key)),

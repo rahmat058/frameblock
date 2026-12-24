@@ -17,6 +17,7 @@ import { navbarsDef } from './navbars.js'
 import { footersDef } from './footers.js'
 import { logosDef } from './logos.js'
 import { calloutsDef } from './callouts.js'
+import { animationsDef } from './animations.js'
 
 export const sectionDefs = [
   heroesDef,
@@ -38,4 +39,5 @@ export const sectionDefs = [
   footersDef,
   logosDef,
   calloutsDef,
+  animationsDef,
 ]

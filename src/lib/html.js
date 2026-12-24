@@ -1,4 +1,5 @@
 import { RUNTIME_JS } from './exportRuntime'
+import motionCss from '@/styles/motion.css?raw'
 import {
   FONT_BY_TOKEN,
   DEFAULT_BODY_FONT,
@@ -99,6 +100,7 @@ export function generateFullHTML(state) {
     `<title>${escHtml(title)}</title>`,
     '<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>',
     `<style>
+${motionCss}
 button:not(:disabled),
 [role="button"]:not([aria-disabled="true"]),
 a[href],

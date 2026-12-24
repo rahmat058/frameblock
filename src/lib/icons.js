@@ -103,6 +103,14 @@ import clipboardCheck from 'lucide-static/icons/clipboard-check.svg?raw'
 import starHalf from 'lucide-static/icons/star-half.svg?raw'
 import handshake from 'lucide-static/icons/handshake.svg?raw'
 import layoutGrid from 'lucide-static/icons/layout-grid.svg?raw'
+import copy from 'lucide-static/icons/copy.svg?raw'
+import trash2 from 'lucide-static/icons/trash-2.svg?raw'
+import panelRight from 'lucide-static/icons/panel-right.svg?raw'
+import loaderCircle from 'lucide-static/icons/loader-circle.svg?raw'
+import wandSparkles from 'lucide-static/icons/wand-sparkles.svg?raw'
+import orbit from 'lucide-static/icons/orbit.svg?raw'
+import activity from 'lucide-static/icons/activity.svg?raw'
+import rotateCw from 'lucide-static/icons/rotate-cw.svg?raw'
 
 const RAW_ICONS = {
   rocket,
@@ -210,6 +218,14 @@ const RAW_ICONS = {
   'star-half': starHalf,
   handshake,
   'layout-grid': layoutGrid,
+  copy,
+  'trash-2': trash2,
+  'panel-right': panelRight,
+  'loader-circle': loaderCircle,
+  'wand-sparkles': wandSparkles,
+  orbit,
+  activity,
+  'rotate-cw': rotateCw,
 }
 
 export const ICON_NAMES = Object.keys(RAW_ICONS)

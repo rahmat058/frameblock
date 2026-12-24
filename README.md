@@ -8,7 +8,7 @@ A visual page builder built with **Vite + React**, **Tailwind CSS 4** and **Luci
 
 ## ✨ Features
 
-- **Massive library** — 106 section demos across 19 families (Heroes, Features, CTA, Pricing, Testimonials, FAQ, Stats, Team, Content, Steps, Blog, Gallery, Contact, Newsletter, Products, Navbars, Footers, Logos, Callouts) plus 114 element demos across 10 categories (Layout, Typography, Buttons, Cards, Alerts, Forms, Navigation, Media, Data Display, Overlays).
+- **Massive library** — 119 section demos across 20 families (Heroes, Features, CTA, Pricing, Testimonials, FAQ, Stats, Team, Content, Steps, Blog, Gallery, Contact, Newsletter, Products, Navbars, Footers, Logos, Callouts, Animations) plus 127 element demos across 11 categories (Layout, Typography, Buttons, Micro Interactions, Cards, Alerts, Forms, Navigation, Media, Data Display, Overlays).
 - **Variant switching** — every section family ships with multiple demos; swap the selected block to another variant from the properties panel (undoable).
 - **Drag & drop + click-to-add** — drag tiles from the palette onto the canvas (pointer and touch) or click/tap them to insert relative to the current selection.
 - **Nested composition** — containers, grids, stacks and card wrappers accept child elements; blocks are dropped before/after other blocks.
@@ -75,8 +75,8 @@ frameblock/
 │   │   └── library/
 │   │       ├── index.js           # def lookups, palette entries, tile counts
 │   │       ├── shared.js          # shared class constants + template helpers
-│   │       ├── elements/          # 10 element categories
-│   │       └── sections/          # 19 section families (106 demos)
+│   │       ├── elements/          # 11 element categories
+│   │       └── sections/          # 20 section families (119 demos)
 │   ├── lib/
 │   │   ├── node.js                # tree helpers (insert, move, clone, delete, guards)
 │   │   ├── classTools.js          # class token toggles + exclusive preset groups

@@ -142,6 +142,7 @@ import {
   ShoppingBag,
   Rows3,
   ShieldCheck,
+  Orbit,
 } from 'lucide-react'
 
 export const UI_ICONS = {
@@ -161,7 +162,7 @@ export const UI_ICONS = {
   Type, Square, TextCursorInput, PanelTop, PanelBottom, Tags, LayoutTemplate, Boxes,
   PanelLeftClose, PanelRightClose, ImagePlus,
   Heading1, Heading2, Heading3, Heading4, Heading5, Heading6, Pilcrow, Link, ShoppingBag,
-  Rows3, ShieldCheck,
+  Rows3, ShieldCheck, Orbit,
 }
 
 export function getUiIcon(name) {

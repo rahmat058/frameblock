@@ -7,6 +7,7 @@ export const ELEMENT_CATEGORIES = [
   { id: 'layout', label: 'Layout', icon: 'LayoutGrid', description: 'Containers, grids and spacing helpers' },
   { id: 'typography', label: 'Typography', icon: 'Type', description: 'Headings, paragraphs and text styles' },
   { id: 'buttons', label: 'Buttons', icon: 'MousePointerClick', description: 'Calls to action and button styles' },
+  { id: 'micro-interactions', label: 'Micro Interactions', icon: 'MousePointerClick', description: 'Animated icon buttons, toggles and hover feedback' },
   { id: 'cards', label: 'Cards', icon: 'Square', description: 'Content cards and containers' },
   { id: 'alerts', label: 'Alerts', icon: 'TriangleAlert', description: 'Inline messages and callouts' },
   { id: 'forms', label: 'Forms', icon: 'TextCursorInput', description: 'Inputs, selects and complete forms' },

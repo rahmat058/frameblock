@@ -1,0 +1,180 @@
+/* Frameblock motion utilities — shared by the builder canvas and exported HTML */
+
+@keyframes fb-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes fb-float-x {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+}
+@keyframes fb-tilt {
+  0%, 100% { transform: rotate(-2deg) translateY(0); }
+  50% { transform: rotate(2deg) translateY(-4px); }
+}
+@keyframes fb-wiggle {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+@keyframes fb-swing {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+@keyframes fb-shake {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  20% { transform: translateX(-4px) rotate(-4deg); }
+  40% { transform: translateX(4px) rotate(4deg); }
+  60% { transform: translateX(-3px) rotate(-3deg); }
+  80% { transform: translateX(3px) rotate(3deg); }
+}
+@keyframes fb-heartbeat {
+  0%, 100% { transform: scale(1); }
+  14% { transform: scale(1.2); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.12); }
+  70% { transform: scale(1); }
+}
+@keyframes fb-shimmer {
+  0% { transform: translateX(-150%) skewX(-12deg); }
+  100% { transform: translateX(250%) skewX(-12deg); }
+}
+@keyframes fb-shine {
+  0% { transform: translateX(-120%) skewX(-12deg); }
+  100% { transform: translateX(220%) skewX(-12deg); }
+}
+@keyframes fb-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes fb-fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fb-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fb-pop {
+  0% { opacity: 0; transform: scale(0.85); }
+  70% { opacity: 1; transform: scale(1.04); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes fb-slide-right {
+  from { opacity: 0; transform: translateX(-24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fb-grow {
+  from { width: 0%; }
+  to { width: var(--fb-to, 75%); }
+}
+@keyframes fb-indeterminate {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(400%); }
+}
+@keyframes fb-bar {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+@keyframes fb-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes fb-typing {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+@keyframes fb-caret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes fb-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.45); }
+  50% { box-shadow: 0 0 0 12px rgba(99, 102, 241, 0); }
+}
+@keyframes fb-ripple {
+  0% { transform: scale(0.6); opacity: 0.7; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+@keyframes fb-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@keyframes fb-bounce-x {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(6px); }
+}
+
+.fb-anim-float { animation: fb-float 4s ease-in-out infinite; }
+.fb-anim-float-slow { animation: fb-float 6.5s ease-in-out infinite; }
+.fb-anim-float-fast { animation: fb-float 2.6s ease-in-out infinite; }
+.fb-anim-float-x { animation: fb-float-x 5s ease-in-out infinite; }
+.fb-anim-tilt { animation: fb-tilt 5s ease-in-out infinite; }
+.fb-anim-wiggle { animation: fb-wiggle 0.9s ease-in-out infinite; }
+.fb-anim-swing { animation: fb-swing 2.2s ease-in-out infinite; }
+.fb-anim-shake { animation: fb-shake 0.9s ease-in-out infinite; }
+.fb-anim-heartbeat { animation: fb-heartbeat 1.6s ease-in-out infinite; }
+.fb-anim-shimmer { animation: fb-shimmer 2.6s ease-in-out infinite; }
+.fb-anim-marquee { animation: fb-marquee 24s linear infinite; }
+.fb-anim-marquee-slow { animation: fb-marquee 38s linear infinite; }
+.fb-anim-fade-up { animation: fb-fade-up 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.fb-anim-fade-in { animation: fb-fade-in 0.9s ease both; }
+.fb-anim-pop { animation: fb-pop 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.fb-anim-slide-right { animation: fb-slide-right 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.fb-anim-grow { animation: fb-grow 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.fb-anim-indeterminate { animation: fb-indeterminate 1.4s ease-in-out infinite; }
+.fb-anim-bar { transform-origin: bottom; animation: fb-bar 1s ease-in-out infinite; }
+.fb-anim-orbit { animation: fb-orbit 12s linear infinite; }
+.fb-anim-orbit-slow { animation: fb-orbit 20s linear infinite; }
+.fb-anim-orbit-reverse { animation: fb-orbit 12s linear infinite reverse; }
+.fb-anim-typing { animation: fb-typing 2.6s steps(36) both; }
+.fb-anim-caret { animation: fb-caret 1s step-end infinite; }
+.fb-anim-glow { animation: fb-glow 2.2s ease-in-out infinite; }
+.fb-anim-ripple { animation: fb-ripple 1.6s ease-out infinite; }
+.fb-anim-blink { animation: fb-blink 1.4s ease-in-out infinite; }
+.fb-anim-bounce-x { animation: fb-bounce-x 1.4s ease-in-out infinite; }
+
+.fb-delay-1 { animation-delay: 100ms; }
+.fb-delay-2 { animation-delay: 200ms; }
+.fb-delay-3 { animation-delay: 300ms; }
+.fb-delay-4 { animation-delay: 400ms; }
+.fb-delay-5 { animation-delay: 500ms; }
+.fb-delay-6 { animation-delay: 600ms; }
+.fb-delay-8 { animation-delay: 800ms; }
+.fb-delay-10 { animation-delay: 1000ms; }
+.fb-delay-12 { animation-delay: 1200ms; }
+
+.fb-pause-hover:hover { animation-play-state: paused; }
+
+.fb-hover-shake:hover { animation: fb-shake 0.6s ease-in-out; }
+.fb-hover-wiggle:hover { animation: fb-wiggle 0.7s ease-in-out; }
+.fb-hover-pop:hover { animation: fb-pop 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.fb-hover-heartbeat:hover { animation: fb-heartbeat 1s ease-in-out infinite; }
+.fb-hover-float:hover { animation: fb-float 1.4s ease-in-out infinite; }
+.fb-hover-swing:hover { animation: fb-swing 1s ease-in-out; }
+
+.fb-hover-shine { position: relative; overflow: hidden; }
+.fb-hover-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transform: translateX(-120%) skewX(-12deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+}
+.fb-hover-shine:hover::after { animation: fb-shine 0.8s ease; }
+
+.group:hover .fb-group-wiggle { animation: fb-wiggle 0.7s ease-in-out; }
+.group:hover .fb-group-shake { animation: fb-shake 0.7s ease-in-out; }
+.group:hover .fb-group-pop { animation: fb-pop 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.group:hover .fb-group-heartbeat { animation: fb-heartbeat 1s ease-in-out infinite; }
+.group:hover .fb-group-float { animation: fb-float 1.4s ease-in-out infinite; }
+.group:hover .fb-group-swing { animation: fb-swing 1s ease-in-out; }
+.group:hover .fb-group-bounce-x { animation: fb-bounce-x 0.9s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="fb-anim-"],
+  [class*="fb-hover-"],
+  [class*="fb-group-"] {
+    animation: none !important;
+  }
+}
