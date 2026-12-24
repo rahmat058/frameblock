@@ -1,3 +1,4 @@
+import { AnimatePresence, motion } from 'motion/react'
 import { DndContext, DragOverlay } from '@dnd-kit/core'
 import { useBuilderStore } from '@/store/builderStore'
 import { useDragStore } from '@/store/dragStore'
@@ -53,17 +54,24 @@ export default function App() {
           <CanvasArea />
           <PropertiesPanel />
 
-          {anyDrawerOpen ? (
-            <button
-              type="button"
-              aria-label="Close panels"
-              onClick={() => {
-                setPanel('palette', false)
-                setPanel('properties', false)
-              }}
-              className="fixed inset-x-0 bottom-7 top-[52px] z-30 cursor-default bg-slate-950/40 md:hidden"
-            />
-          ) : null}
+          <AnimatePresence>
+            {anyDrawerOpen ? (
+              <motion.button
+                key="drawer-backdrop"
+                type="button"
+                aria-label="Close panels"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.18 }}
+                onClick={() => {
+                  setPanel('palette', false)
+                  setPanel('properties', false)
+                }}
+                className="fixed inset-x-0 bottom-7 top-[52px] z-30 cursor-default bg-slate-950/40 md:hidden"
+              />
+            ) : null}
+          </AnimatePresence>
 
           <DragOverlay dropAnimation={null}>
             {activeDrag ? <DragOverlayCard active={activeDrag} /> : null}

@@ -19,7 +19,9 @@
       "Shell(set:*)",
       "Shell(npx vitest run src/lib/__tests__/library.test.js)",
       "Shell(type:*)",
-      "Shell(npx vitest run)"
+      "Shell(npx vitest run)",
+      "Shell(node -e \"const p=require('./node_modules/motion/package.json'); console.log(p.version); console.log(JSON.stringify(p.exports&&p.exports['./react'],null,2))\")",
+      "powershell"
     ],
     "deny": [],
     "defaultMode": "default"

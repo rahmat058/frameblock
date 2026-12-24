@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { motion } from 'motion/react'
 import { Search, X } from 'lucide-react'
 import { useBuilderStore } from '@/store/builderStore'
 import { useMediaQuery } from '@/hooks/useMediaQuery'
@@ -51,15 +52,18 @@ export default function Palette() {
   const elementCount = elements.reduce((sum, e) => sum + e.tiles.length, 0)
 
   return (
-    <aside
+    <motion.aside
       aria-label="Component library"
       aria-hidden={!open ? true : undefined}
+      initial={false}
+      animate={{ x: isMobile && !open ? '-100%' : 0 }}
+      transition={{ type: 'spring', stiffness: 420, damping: 38, mass: 0.8 }}
       className={cn(
         'flex flex-col overflow-hidden border-r border-slate-200 bg-white',
         isMobile
-          ? 'fixed bottom-7 left-0 top-[52px] z-40 w-72 max-w-[85vw] shadow-2xl transition-transform duration-200'
+          ? 'fixed bottom-7 left-0 top-[52px] z-40 w-72 max-w-[85vw] shadow-2xl'
           : 'w-72 shrink-0',
-        isMobile && !open ? '-translate-x-full pointer-events-none' : 'translate-x-0',
+        isMobile && !open && 'pointer-events-none',
       )}
     >
       <div className="border-b border-slate-200 p-2.5">
@@ -160,6 +164,6 @@ export default function Palette() {
           </div>
         )}
       </div>
-    </aside>
+    </motion.aside>
   )
 }

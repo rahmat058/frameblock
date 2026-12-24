@@ -37,18 +37,18 @@ export const heroesDef = {
       id: 'gradient',
       label: 'Gradient',
       icon: 'Palette',
-      description: 'Vibrant gradient backdrop with light buttons',
+      description: 'Deep indigo backdrop with light buttons',
       tags: ['hero', 'gradient', 'colorful'],
-      html: `<section class="bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 py-20 sm:py-28">
+      html: `<section class="bg-gradient-to-br from-indigo-700 via-indigo-800 to-slate-900 py-20 sm:py-28">
   <div class="mx-auto w-full max-w-5xl px-4 text-center sm:px-6 lg:px-8">
     <span class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">${icon('rocket', 'h-3.5 w-3.5')} Launch week</span>
     <h1 class="mt-6 text-5xl font-extrabold tracking-tight text-white sm:text-6xl">Turn ideas into polished pages today</h1>
-    <p class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-indigo-100">A complete visual builder with 100+ sections, live previews and one-click HTML export. No code required.</p>
+    <p class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">A complete visual builder with 100+ sections, live previews and one-click HTML export. No code required.</p>
     <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
       <a href="#" class="${BTN_LIGHT}">Get started free ${ARROW}</a>
       <a href="#" class="${BTN_GHOST_LIGHT}">Browse templates</a>
     </div>
-    <p class="mt-6 text-sm text-indigo-200">Free 14-day trial · No credit card required</p>
+    <p class="mt-6 text-sm text-slate-400">Free 14-day trial · No credit card required</p>
   </div>
 </section>`,
     },

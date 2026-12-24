@@ -114,7 +114,7 @@ export const featuresDef = {
       <h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">One workspace, every building block</h2>
     </div>
     <div class="mt-10 grid gap-4 md:grid-cols-3">
-      <div class="rounded-2xl border border-white/10 bg-gradient-to-br from-indigo-600/40 to-violet-600/20 p-6 md:col-span-2">
+      <div class="rounded-2xl border border-white/10 bg-indigo-500/15 p-6 md:col-span-2">
         <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-indigo-200">${icon('layers', 'h-6 w-6')}</span>
         <h3 class="mt-4 text-xl font-semibold text-white">Drag, drop, done</h3>
         <p class="mt-2 max-w-md text-sm leading-6 text-slate-300">Drop sections anywhere on the page. Nest elements inside containers and reorder with a single drag.</p>
@@ -129,7 +129,7 @@ export const featuresDef = {
         <h3 class="mt-4 text-base font-semibold text-white">Live preview</h3>
         <p class="mt-2 text-sm leading-6 text-slate-400">Check desktop, tablet and mobile before publishing.</p>
       </div>
-      <div class="rounded-2xl border border-white/10 bg-gradient-to-br from-slate-800 to-slate-900 p-6 md:col-span-2">
+      <div class="rounded-2xl border border-white/10 bg-slate-900 p-6 md:col-span-2">
         <div class="flex items-center justify-between gap-6">
           <div>
             <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-fuchsia-300">${icon('code', 'h-5 w-5')}</span>
@@ -198,7 +198,7 @@ export const featuresDef = {
       <span class="${EYEBROW}">By the numbers</span>
       <h2 class="${H2} mt-4">Momentum your team can feel</h2>
     </div>
-    <div class="mt-12 grid gap-6 rounded-3xl bg-gradient-to-br from-indigo-600 to-violet-600 p-8 text-white sm:grid-cols-4 sm:p-10">
+    <div class="mt-12 grid gap-6 rounded-3xl bg-indigo-700 p-8 text-white sm:grid-cols-4 sm:p-10">
       ${[['12k+', 'Teams building'], ['150+', 'Section demos'], ['99.9%', 'Host reliability'], ['4.9/5', 'Customer rating']].map(([v, l]) => `<div class="text-center"><div class="text-3xl font-extrabold sm:text-4xl">${v}</div><div class="mt-1 text-sm text-indigo-100">${l}</div></div>`).join('')}
     </div>
   </div>

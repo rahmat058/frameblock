@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
+import { motion } from 'motion/react'
 import { ExternalLink, Eye, X } from 'lucide-react'
 import { useBuilderStore } from '@/store/builderStore'
 import { generateFullHTML } from '@/lib/html'
@@ -50,13 +51,21 @@ export default function PreviewModal() {
   }
 
   return createPortal(
-    <div
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.2, ease: 'easeOut' }}
       className="fixed inset-0 z-[120] flex items-center justify-center bg-slate-950/70 p-3 backdrop-blur-sm sm:p-6"
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) closePreview()
       }}
     >
-      <div className="flex h-[92vh] w-[96vw] max-w-[1500px] flex-col overflow-hidden rounded-2xl bg-slate-900 shadow-2xl ring-1 ring-white/10">
+      <motion.div
+        initial={{ opacity: 0, y: 18, scale: 0.97 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        transition={{ type: 'spring', stiffness: 380, damping: 32, mass: 0.8 }}
+        className="flex h-[92vh] w-[96vw] max-w-[1500px] flex-col overflow-hidden rounded-2xl bg-slate-900 shadow-2xl ring-1 ring-white/10"
+      >
         <div className="flex h-12 shrink-0 items-center gap-2 border-b border-white/10 px-3 sm:px-4">
           <span className="flex shrink-0 items-center gap-2 text-sm font-semibold text-slate-100">
             <Eye className="h-4 w-4 text-indigo-400" />
@@ -97,8 +106,8 @@ export default function PreviewModal() {
             className="h-full min-h-[400px] shrink-0 border-0 bg-white shadow-xl transition-[width] duration-300"
           />
         </div>
-      </div>
-    </div>,
+      </motion.div>
+    </motion.div>,
     document.body,
   )
 }

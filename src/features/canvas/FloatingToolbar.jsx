@@ -1,4 +1,5 @@
 import { createPortal } from 'react-dom'
+import { motion } from 'motion/react'
 import { ArrowUp, ArrowDown, ArrowUpToLine, Copy, Trash2 } from 'lucide-react'
 import { useBuilderStore } from '@/store/builderStore'
 import { useDragStore } from '@/store/dragStore'
@@ -48,9 +49,13 @@ export default function FloatingToolbar({ hidden }) {
   const store = useBuilderStore.getState()
 
   return createPortal(
-    <div
+    <motion.div
+      key={selectedId}
       data-bld-floating-toolbar
       style={{ top, left }}
+      initial={{ opacity: 0, y: 6, scale: 0.94 }}
+      animate={{ opacity: 1, y: 0, scale: 1 }}
+      transition={{ type: 'spring', stiffness: 520, damping: 34, mass: 0.6 }}
       className="flex items-center gap-0.5 rounded-lg border border-white/10 bg-slate-900 px-1.5 py-1 shadow-xl"
     >
       <span className="flex max-w-[150px] items-center gap-1.5 truncate border-r border-white/10 pr-2 text-[10px] font-bold uppercase tracking-wide text-slate-300">
@@ -88,7 +93,7 @@ export default function FloatingToolbar({ hidden }) {
           onClick={() => useBuilderStore.getState().deleteNode(selectedId)}
         />
       </div>
-    </div>,
+    </motion.div>,
     document.body,
   )
 }

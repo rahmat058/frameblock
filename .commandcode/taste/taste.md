@@ -1,1 +1,3 @@
 - Wants apps they build to carry an independent identity — no name, brand, or author credit inherited from the source/upstream project it was rebuilt from (rejected keeping the original project's lineage in naming). Confidence: 0.65
+- Rejects "AI slop" styling — specifically rainbow/three-stop gradients (indigo→violet→fuchsia, pastel multi-color washes) — in favor of solid, restrained color treatments. Confidence: 0.65
+- Expects `cursor: pointer` on every interactive element (buttons, `a` tags, role=button) site-wide as a base rule, not per-component. Confidence: 0.6

@@ -12,9 +12,9 @@ const faqs = [
 const item = ([q, a], i) => `<div data-accordion-item class="rounded-xl border border-slate-200 bg-white shadow-sm">
   <button type="button" data-accordion-trigger aria-expanded="${i === 0 ? 'true' : 'false'}" class="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-slate-900">
     <span>${q}</span>
-    <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform ${i === 0 ? 'rotate-180' : ''}">${icon('chevron-down', 'h-4 w-4')}</span>
+    <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform duration-300 ${i === 0 ? 'rotate-180' : ''}">${icon('chevron-down', 'h-4 w-4')}</span>
   </button>
-  <div data-accordion-panel class="${i === 0 ? '' : 'hidden '}px-5 pb-4 text-sm leading-6 text-slate-600">${a}</div>
+  <div data-accordion-panel class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows: ${i === 0 ? '1fr' : '0fr'}"><div class="overflow-hidden"><div class="px-5 pb-4 text-sm leading-6 text-slate-600">${a}</div></div></div>
 </div>`
 
 export const faqDef = {

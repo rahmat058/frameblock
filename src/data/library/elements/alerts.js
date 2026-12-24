@@ -90,7 +90,7 @@ export const alertsDef = {
       icon: 'Info',
       description: 'Pastel soft-fill callout',
       tags: ['alert', 'soft'],
-      html: `<div class="rounded-2xl bg-gradient-to-r from-sky-50 via-indigo-50 to-violet-50 p-5">
+      html: `<div class="rounded-2xl bg-indigo-50 p-5">
   <div class="flex items-start gap-3">
     <span class="text-indigo-500">${icon('lightbulb', 'h-5 w-5 shrink-0')}</span>
     <div class="text-sm leading-6 text-slate-700">

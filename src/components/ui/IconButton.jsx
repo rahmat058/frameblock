@@ -1,3 +1,4 @@
+import { motion } from 'motion/react'
 import { cn } from '@/lib/cn'
 import UiIcon from './UiIcon'
 
@@ -22,13 +23,15 @@ export default function IconButton({
   type = 'button',
 }) {
   return (
-    <button
+    <motion.button
       type={type}
       title={label}
       aria-label={label}
       aria-pressed={active || undefined}
       disabled={disabled}
       onClick={onClick}
+      whileTap={disabled ? undefined : { scale: 0.94 }}
+      transition={{ type: 'spring', stiffness: 500, damping: 30 }}
       className={cn(
         'inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-lg px-2 text-xs font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400 disabled:cursor-not-allowed disabled:opacity-40',
         tones[active ? 'active' : tone],
@@ -37,6 +40,6 @@ export default function IconButton({
     >
       <UiIcon name={icon} className="h-4 w-4 shrink-0" />
       {text ? <span className="hidden sm:inline">{text}</span> : null}
-    </button>
+    </motion.button>
   )
 }

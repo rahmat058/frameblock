@@ -161,11 +161,11 @@ export const cardsDef = {
     },
     {
       id: 'gradient',
-      label: 'Gradient',
+      label: 'Indigo',
       icon: 'Sparkles',
-      description: 'Accent gradient card',
-      tags: ['card', 'gradient', 'feature'],
-      html: `<div class="rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 p-6 text-white shadow-lg">
+      description: 'Solid indigo accent card',
+      tags: ['card', 'indigo', 'feature'],
+      html: `<div class="rounded-2xl bg-indigo-700 p-6 text-white shadow-lg">
   <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/15">${icon('rocket', 'h-6 w-6')}</span>
   <h3 class="mt-4 text-lg font-semibold">Ship in record time</h3>
   <p class="mt-2 text-sm leading-6 text-indigo-100">Start from a library of conversion-ready sections and make them yours in minutes.</p>

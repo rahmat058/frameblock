@@ -29,11 +29,11 @@ export const ctaDef = {
     },
     {
       id: 'gradient',
-      label: 'Gradient',
+      label: 'Indigo',
       icon: 'Palette',
-      description: 'Bold gradient band with light button',
-      tags: ['cta', 'gradient', 'colorful'],
-      html: `<section class="bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 py-16 sm:py-24">
+      description: 'Bold indigo band with light button',
+      tags: ['cta', 'indigo', 'colorful'],
+      html: `<section class="bg-indigo-700 py-16 sm:py-24">
   <div class="mx-auto flex w-full max-w-5xl flex-col items-center gap-6 px-4 text-center sm:px-6 lg:flex-row lg:justify-between lg:text-left">
     <div class="max-w-2xl">
       <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Start building something remarkable today</h2>

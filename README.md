@@ -1,5 +1,7 @@
 # Frameblock
 
+**Live demo:** https://frameblock.netlify.app
+
 A visual page builder built with **Vite + React**, **Tailwind CSS 4** and **Lucide** icons. Drag ready-made sections onto a canvas, edit copy inline, tune typography, spacing and colors, then preview and export a standalone HTML page.
 
 ---

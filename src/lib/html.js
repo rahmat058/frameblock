@@ -98,6 +98,22 @@ export function generateFullHTML(state) {
     '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
     `<title>${escHtml(title)}</title>`,
     '<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>',
+    `<style>
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+a[href],
+summary,
+select:not(:disabled) {
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>`,
   ]
   if (fontUrl) headParts.push(`<link rel="preconnect" href="https://fonts.googleapis.com">`)
   if (fontUrl) headParts.push(`<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>`)

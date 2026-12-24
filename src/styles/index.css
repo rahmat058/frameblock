@@ -61,6 +61,14 @@
   body {
     @apply bg-slate-100 text-slate-900 antialiased;
   }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href],
+  summary,
+  select:not(:disabled),
+  label[for] {
+    cursor: pointer;
+  }
 }
 
 /* Slim scrollbars inside the builder chrome */

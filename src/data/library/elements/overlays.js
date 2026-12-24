@@ -25,23 +25,23 @@ export const overlaysDef = {
   <div data-accordion-item>
     <button type="button" data-accordion-trigger aria-expanded="true" class="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-slate-900">
       <span>What is included in the free plan?</span>
-      <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform rotate-180">${icon('chevron-down', 'h-4 w-4')}</span>
+      <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform duration-300 rotate-180">${icon('chevron-down', 'h-4 w-4')}</span>
     </button>
-    <div data-accordion-panel class="px-5 pb-4 text-sm leading-6 text-slate-600">The free plan includes one published page, 20 blocks and unlimited previews. You can upgrade at any time.</div>
+    <div data-accordion-panel class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows: 1fr"><div class="overflow-hidden"><div class="px-5 pb-4 text-sm leading-6 text-slate-600">The free plan includes one published page, 20 blocks and unlimited previews. You can upgrade at any time.</div></div></div>
   </div>
   <div data-accordion-item>
     <button type="button" data-accordion-trigger aria-expanded="false" class="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-slate-900">
       <span>Can I use my own domain?</span>
-      <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform">${icon('chevron-down', 'h-4 w-4')}</span>
+      <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform duration-300">${icon('chevron-down', 'h-4 w-4')}</span>
     </button>
-    <div data-accordion-panel class="hidden px-5 pb-4 text-sm leading-6 text-slate-600">Yes. Add any custom domain and we handle SSL certificates automatically at no extra cost.</div>
+    <div data-accordion-panel class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows: 0fr"><div class="overflow-hidden"><div class="px-5 pb-4 text-sm leading-6 text-slate-600">Yes. Add any custom domain and we handle SSL certificates automatically at no extra cost.</div></div></div>
   </div>
   <div data-accordion-item>
     <button type="button" data-accordion-trigger aria-expanded="false" class="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-slate-900">
       <span>Do I need to know how to code?</span>
-      <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform">${icon('chevron-down', 'h-4 w-4')}</span>
+      <span data-accordion-icon class="shrink-0 text-slate-500 transition-transform duration-300">${icon('chevron-down', 'h-4 w-4')}</span>
     </button>
-    <div data-accordion-panel class="hidden px-5 pb-4 text-sm leading-6 text-slate-600">Not at all. Drag sections onto the canvas, double-click text to edit it, then export clean HTML whenever you are ready.</div>
+    <div data-accordion-panel class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows: 0fr"><div class="overflow-hidden"><div class="px-5 pb-4 text-sm leading-6 text-slate-600">Not at all. Drag sections onto the canvas, double-click text to edit it, then export clean HTML whenever you are ready.</div></div></div>
   </div>
 </div>`,
     },
@@ -55,16 +55,16 @@ export const overlaysDef = {
   <div data-accordion-item class="rounded-xl border border-slate-200 bg-white shadow-sm">
     <button type="button" data-accordion-trigger aria-expanded="true" class="flex w-full items-center justify-between gap-4 px-4 py-3 text-left text-sm font-semibold text-slate-900">
       <span>How does billing work?</span>
-      <span data-accordion-icon class="text-slate-500 transition-transform rotate-180">${icon('chevron-down', 'h-4 w-4')}</span>
+      <span data-accordion-icon class="text-slate-500 transition-transform duration-300 rotate-180">${icon('chevron-down', 'h-4 w-4')}</span>
     </button>
-    <div data-accordion-panel class="border-t border-slate-100 px-4 py-3 text-sm leading-6 text-slate-600">Plans renew monthly or yearly. You can switch between them at any point and the difference is prorated automatically.</div>
+    <div data-accordion-panel class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows: 1fr"><div class="overflow-hidden"><div class="border-t border-slate-100 px-4 py-3 text-sm leading-6 text-slate-600">Plans renew monthly or yearly. You can switch between them at any point and the difference is prorated automatically.</div></div></div>
   </div>
   <div data-accordion-item class="rounded-xl border border-slate-200 bg-white shadow-sm">
     <button type="button" data-accordion-trigger aria-expanded="false" class="flex w-full items-center justify-between gap-4 px-4 py-3 text-left text-sm font-semibold text-slate-900">
       <span>Can I cancel any time?</span>
-      <span data-accordion-icon class="text-slate-500 transition-transform">${icon('chevron-down', 'h-4 w-4')}</span>
+      <span data-accordion-icon class="text-slate-500 transition-transform duration-300">${icon('chevron-down', 'h-4 w-4')}</span>
     </button>
-    <div data-accordion-panel class="hidden border-t border-slate-100 px-4 py-3 text-sm leading-6 text-slate-600">Yes — cancel from the billing page in two clicks. Your pages stay live until the end of the billing period.</div>
+    <div data-accordion-panel class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows: 0fr"><div class="overflow-hidden"><div class="border-t border-slate-100 px-4 py-3 text-sm leading-6 text-slate-600">Yes — cancel from the billing page in two clicks. Your pages stay live until the end of the billing period.</div></div></div>
   </div>
 </div>`,
     },

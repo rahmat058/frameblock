@@ -34,11 +34,11 @@ export const statsDef = {
     },
     {
       id: 'gradient',
-      label: 'Gradient',
+      label: 'Indigo',
       icon: 'Palette',
-      description: 'Vibrant gradient stats band',
-      tags: ['stats', 'gradient', 'colorful'],
-      html: `<section class="bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 py-16 sm:py-24">
+      description: 'Solid indigo stats band',
+      tags: ['stats', 'indigo', 'colorful'],
+      html: `<section class="bg-indigo-700 py-16 sm:py-24">
   <div class="mx-auto w-full max-w-5xl px-4 text-center sm:px-6 lg:px-8">
     <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Numbers that speak for themselves</h2>
     <p class="mx-auto mt-3 max-w-xl text-indigo-100">Real results from teams building with our canvas every day.</p>

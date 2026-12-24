@@ -28,17 +28,17 @@ export const calloutsDef = {
       id: 'promo-banner',
       label: 'Promo Banner',
       icon: 'Percent',
-      description: 'Gradient promo card with primary action',
+      description: 'Indigo promo card with primary action',
       tags: ['callout', 'promo', 'offer', 'banner'],
       html: `<section class="bg-white py-10 sm:py-16">
   <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
-    <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 px-6 py-10 text-white sm:px-10">
+    <div class="relative overflow-hidden rounded-3xl bg-slate-900 px-6 py-10 text-white sm:px-10">
       <div class="pointer-events-none absolute -right-10 -top-10 h-48 w-48 rounded-full bg-white/10 blur-2xl"></div>
       <div class="relative flex flex-col items-center justify-between gap-6 text-center lg:flex-row lg:text-left">
         <div class="max-w-2xl">
           <span class="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider">${icon('percent', 'h-3.5 w-3.5')} Limited offer</span>
           <h2 class="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Save 25% on annual plans this week</h2>
-          <p class="mt-3 text-indigo-100">Unlock every section, all fonts and unlimited pages with code <span class="font-mono font-semibold text-white">LAUNCH25</span>.</p>
+          <p class="mt-3 text-slate-300">Unlock every section, all fonts and unlimited pages with code <span class="font-mono font-semibold text-white">LAUNCH25</span>.</p>
         </div>
         <a href="#" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-indigo-700 shadow-sm transition hover:bg-indigo-50">Claim offer ${ARROW}</a>
       </div>

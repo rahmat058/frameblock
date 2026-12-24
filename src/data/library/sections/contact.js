@@ -25,7 +25,7 @@ const infoRow = (ic, label, value) => `<div class="flex items-center gap-3">
   <div><div class="text-xs text-slate-500">${label}</div><div class="text-sm font-medium text-slate-900">${value}</div></div>
 </div>`
 
-const mapPanel = `<div class="relative flex h-full min-h-[320px] items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-sky-100 via-slate-100 to-emerald-100">
+const mapPanel = `<div class="relative flex h-full min-h-[320px] items-center justify-center overflow-hidden rounded-2xl bg-slate-100">
   <div class="absolute left-6 top-10 h-px w-1/2 rotate-6 bg-slate-300"></div>
   <div class="absolute bottom-12 right-8 h-px w-2/5 -rotate-12 bg-slate-300"></div>
   <div class="relative flex flex-col items-center gap-2">

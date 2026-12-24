@@ -118,7 +118,7 @@ export const mediaDef = {
       icon: 'MapPin',
       description: 'Decorative location panel',
       tags: ['media', 'map', 'location', 'contact'],
-      html: `<div class="relative flex h-60 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-sky-100 via-slate-100 to-emerald-100">
+      html: `<div class="relative flex h-60 items-center justify-center overflow-hidden rounded-2xl bg-slate-100">
   <div class="absolute left-6 top-8 h-px w-1/2 rotate-6 bg-slate-300"></div>
   <div class="absolute bottom-10 right-8 h-px w-2/5 -rotate-12 bg-slate-300"></div>
   <div class="absolute left-1/3 top-0 h-full w-px rotate-12 bg-slate-300"></div>

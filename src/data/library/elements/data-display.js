@@ -163,7 +163,7 @@ export const dataDisplayDef = {
     <span class="font-semibold text-indigo-600">68%</span>
   </div>
   <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-200">
-    <div class="h-full w-2/3 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500"></div>
+    <div class="h-full w-2/3 rounded-full bg-indigo-600"></div>
   </div>
   <p class="mt-2 text-xs text-slate-500">6.8 GB of 10 GB used · Upgrade for more space</p>
 </div>`,

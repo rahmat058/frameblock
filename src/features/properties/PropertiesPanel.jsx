@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { motion } from 'motion/react'
 import { useBuilderStore } from '@/store/builderStore'
 import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { findDefById } from '@/data/library'
@@ -46,15 +47,18 @@ export default function PropertiesPanel() {
       (!node.isContainer && !node.isSelfClosing))
 
   return (
-    <aside
+    <motion.aside
       aria-label="Properties"
       aria-hidden={!open ? true : undefined}
+      initial={false}
+      animate={{ x: isMobile && !open ? '100%' : 0 }}
+      transition={{ type: 'spring', stiffness: 420, damping: 38, mass: 0.8 }}
       className={cn(
         'flex flex-col overflow-hidden border-l border-slate-200 bg-slate-50',
         isMobile
-          ? 'fixed bottom-7 right-0 top-[52px] z-40 w-80 max-w-[88vw] bg-white shadow-2xl transition-transform duration-200'
+          ? 'fixed bottom-7 right-0 top-[52px] z-40 w-80 max-w-[88vw] bg-white shadow-2xl'
           : 'w-72 shrink-0',
-        isMobile && !open ? 'translate-x-full pointer-events-none' : 'translate-x-0',
+        isMobile && !open && 'pointer-events-none',
       )}
     >
       {!node ? (
@@ -173,6 +177,6 @@ export default function PropertiesPanel() {
           </div>
         </>
       )}
-    </aside>
+    </motion.aside>
   )
 }

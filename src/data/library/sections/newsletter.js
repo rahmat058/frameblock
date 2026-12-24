@@ -40,7 +40,7 @@ export const newsletterDef = {
       html: `<section class="bg-slate-50 py-16 sm:py-24">
   <div class="mx-auto w-full max-w-5xl px-4 sm:px-6 lg:px-8">
     <div class="grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl lg:grid-cols-2">
-      <div class="bg-gradient-to-br from-indigo-600 to-violet-600 p-8 text-white sm:p-10">
+      <div class="bg-indigo-700 p-8 text-white sm:p-10">
         <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/15">${icon('mail', 'h-6 w-6')}</span>
         <h2 class="mt-6 text-3xl font-bold tracking-tight">Stay in the loop</h2>
         <p class="mt-3 text-indigo-100">Join our monthly digest for product news, fresh templates and behind-the-scenes notes.</p>
@@ -65,11 +65,11 @@ export const newsletterDef = {
       id: 'banner',
       label: 'Banner',
       icon: 'Megaphone',
-      description: 'Gradient email capture banner',
-      tags: ['newsletter', 'banner', 'gradient'],
+      description: 'Indigo email capture banner',
+      tags: ['newsletter', 'banner', 'indigo'],
       html: `<section class="bg-slate-950 py-14 sm:py-20">
   <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col items-center justify-between gap-8 rounded-3xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-6 py-10 text-white sm:px-10 lg:flex-row">
+    <div class="flex flex-col items-center justify-between gap-8 rounded-3xl bg-indigo-700 px-6 py-10 text-white sm:px-10 lg:flex-row">
       <div class="max-w-xl text-center lg:text-left">
         <span class="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider">${icon('bell', 'h-3.5 w-3.5')} Weekly digest</span>
         <h2 class="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">Practical tips for better landing pages</h2>
