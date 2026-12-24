@@ -8,15 +8,29 @@
   --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-montserrat: "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --font-grotesk: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-josefin: "Josefin Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-roboto: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-opensans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-rubik: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  --font-lato: "Lato", ui-sans-serif, system-ui, sans-serif;
+  --font-nunito: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-ubuntu: "Ubuntu", ui-sans-serif, system-ui, sans-serif;
+  --font-sourcesans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-worksans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-manrope: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-raleway: "Raleway", ui-sans-serif, system-ui, sans-serif;
   --font-playfair: "Playfair Display", ui-serif, Georgia, serif;
   --font-lora: "Lora", ui-serif, Georgia, serif;
   --font-merriweather: "Merriweather", ui-serif, Georgia, serif;
+  --font-librebaskerville: "Libre Baskerville", ui-serif, Georgia, serif;
+  --font-neuton: "Neuton", ui-serif, Georgia, serif;
+  --font-arvo: "Arvo", ui-serif, Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 /* ── Safelist: utilities applied at runtime by the properties panel ── */
 /* Keep in sync with src/lib/classTools.js (SAFELIST_GROUPS). */
-@source inline("font-{inter,jakarta,dm,poppins,montserrat,grotesk,playfair,lora,merriweather,mono}");
+@source inline("font-{inter,jakarta,dm,poppins,montserrat,grotesk,josefin,roboto,opensans,rubik,lato,nunito,ubuntu,sourcesans,worksans,manrope,raleway,playfair,lora,merriweather,librebaskerville,neuton,arvo,mono}");
 @source inline("text-{xs,sm,base,lg,xl,2xl,3xl,4xl,5xl,6xl}");
 @source inline("font-{thin,extralight,light,normal,medium,semibold,bold,extrabold,black}");
 @source inline("text-{left,center,right,justify}");

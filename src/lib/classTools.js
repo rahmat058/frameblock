@@ -54,7 +54,7 @@ export const EXCLUSIVE_GROUPS = {
   'text-align': /^text-(?:left|center|right|justify)$/,
   'text-color': colorRegex('text', ['white', 'black', 'transparent', 'current']),
   'font-weight': /^font-(?:thin|extralight|light|normal|medium|semibold|bold|extrabold|black)$/,
-  'font-family': /^font-(?:inter|jakarta|dm|poppins|montserrat|grotesk|playfair|lora|merriweather|mono)$/,
+  'font-family': /^font-(?:inter|jakarta|dm|poppins|montserrat|grotesk|josefin|roboto|opensans|rubik|lato|nunito|ubuntu|sourcesans|worksans|manrope|raleway|playfair|lora|merriweather|librebaskerville|neuton|arvo|mono)$/,
   'bg-color': colorRegex('bg', ['white', 'black', 'transparent']),
   'border-color': colorRegex('border', ['white', 'black', 'transparent']),
   p: spacingRegex('p'),
@@ -118,7 +118,7 @@ export function colorClass(kind, family, shade) {
 // Mirror of the safelist authored in src/styles/index.css (keep in sync).
 export const SAFELIST_GROUPS = {
   spacing: SPACING_PRESETS,
-  fontTokens: ['inter', 'jakarta', 'dm', 'poppins', 'montserrat', 'grotesk', 'playfair', 'lora', 'merriweather', 'mono'],
+  fontTokens: ['inter', 'jakarta', 'dm', 'poppins', 'montserrat', 'grotesk', 'josefin', 'roboto', 'opensans', 'rubik', 'lato', 'nunito', 'ubuntu', 'sourcesans', 'worksans', 'manrope', 'raleway', 'playfair', 'lora', 'merriweather', 'librebaskerville', 'neuton', 'arvo', 'mono'],
   fontSizes: TYPOGRAPHY_PRESETS.sizes,
   fontWeights: TYPOGRAPHY_PRESETS.weights,
   aligns: TYPOGRAPHY_PRESETS.aligns.map((a) => a.cls),

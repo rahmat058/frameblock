@@ -1,20 +1,20 @@
 # Frameblock
 
-**Live demo:** https://frameblock.netlify.app
+🔗 **Live demo:** [https://frameblock.netlify.app](https://frameblock.netlify.app)
 
 A visual page builder built with **Vite + React**, **Tailwind CSS 4** and **Lucide** icons. Drag ready-made sections onto a canvas, edit copy inline, tune typography, spacing and colors, then preview and export a standalone HTML page.
 
 ---
 
-## Features
+## ✨ Features
 
 - **Massive library** — 106 section demos across 19 families (Heroes, Features, CTA, Pricing, Testimonials, FAQ, Stats, Team, Content, Steps, Blog, Gallery, Contact, Newsletter, Products, Navbars, Footers, Logos, Callouts) plus 114 element demos across 10 categories (Layout, Typography, Buttons, Cards, Alerts, Forms, Navigation, Media, Data Display, Overlays).
 - **Variant switching** — every section family ships with multiple demos; swap the selected block to another variant from the properties panel (undoable).
 - **Drag & drop + click-to-add** — drag tiles from the palette onto the canvas (pointer and touch) or click/tap them to insert relative to the current selection.
 - **Nested composition** — containers, grids, stacks and card wrappers accept child elements; blocks are dropped before/after other blocks.
 - **Inline editing** — double-click text on the canvas to edit it in place. Double-click inside a section block to edit any heading, paragraph, link or button inside it. Enter confirms, Esc cancels.
-- **Properties panel** — content / block HTML, variant picker, image source & alt, link URL & target, Tailwind class chips, typography (size, weight, alignment, decoration, transform, italic), **10 font families**, spacing presets, colors (text / background / border palettes), radius & shadow presets, ID and inline style.
-- **Fonts** — Inter (UI) plus 9 Google Fonts available per element and as the page body font: Plus Jakarta Sans, DM Sans, Poppins, Montserrat, Space Grotesk, Playfair Display, Lora, Merriweather, JetBrains Mono.
+- **Properties panel** — content / block HTML, variant picker, image source & alt, link URL & target, Tailwind class chips, typography (size, weight, alignment, decoration, transform, italic), **24 font families**, spacing presets, colors (text / background / border palettes), radius & shadow presets, ID and inline style.
+- **Fonts** — Inter (UI) plus 23 Google Fonts available per element and as the page body font: Plus Jakarta Sans, DM Sans, Poppins, Montserrat, Space Grotesk, Josefin Sans, Roboto, Open Sans, Rubik, Lato, Nunito, Ubuntu, Source Sans 3, Work Sans, Manrope, Raleway, Playfair Display, Lora, Merriweather, Libre Baskerville, Neuton, Arvo, JetBrains Mono.
 - **Undo / Redo history** — snapshot-based history (up to 50 steps) for every document change, with transient edits coalesced into single steps.
 - **Preview** — full-page preview in an iframe with desktop / tablet / mobile widths and "open in new tab".
 - **Export HTML** — downloads a single standalone HTML file with the page title, only the fonts used, Tailwind classes and a small vanilla runtime for interactive demos (mobile nav, accordions, tabs, modals, dropdowns, billing toggle, slider, toasts, dismissibles).
@@ -23,7 +23,7 @@ A visual page builder built with **Vite + React**, **Tailwind CSS 4** and **Luci
 
 ---
 
-## Tech stack
+## 🛠️ Tech stack
 
 | Layer | Choice |
 |---|---|
@@ -38,7 +38,7 @@ A visual page builder built with **Vite + React**, **Tailwind CSS 4** and **Luci
 
 ---
 
-## Getting started
+## 🚀 Getting started
 
 Requires Node.js 20+.
 
@@ -53,11 +53,11 @@ npm test           # run the unit + smoke test suites
 
 ---
 
-## Project structure
+## 📁 Project structure
 
 ```
 frameblock/
-├── index.html                     # Vite entry + Google Fonts for the curated families
+├── index.html                     # Vite entry + Google Fonts for all 24 curated families
 ├── vite.config.js                 # React + Tailwind 4 plugins, @ alias
 ├── src/
 │   ├── main.jsx / App.jsx         # entry + builder shell (DndContext, toolbar, panels, modals)
@@ -102,7 +102,7 @@ frameblock/
 
 ---
 
-## Keyboard shortcuts
+## ⌨️ Keyboard shortcuts
 
 | Shortcut | Action |
 |---|---|
@@ -119,7 +119,7 @@ Shortcuts are ignored while typing in inputs, textareas, selects or inline-edita
 
 ---
 
-## Export notes
+## 📤 Export notes
 
 Exported HTML is self-contained apart from CDN resources:
 
@@ -134,7 +134,7 @@ The preview modal uses the same `generateFullHTML()` pipeline as the export, so 
 
 ---
 
-## Canvas editing rules
+## 🎨 Canvas editing rules
 
 - Canvas nodes are React-rendered **elements** (container divs, headings, paragraphs, buttons, images, etc.) or **blocks** (prebuilt Tailwind HTML sections).
 - Click a node to select it; use the floating toolbar for move up/down, select parent, duplicate and delete.
@@ -143,6 +143,6 @@ The preview modal uses the same `generateFullHTML()` pipeline as the export, so 
 
 ---
 
-## License
+## 📄 License
 
 © 2026 Frameblock — All rights reserved.
