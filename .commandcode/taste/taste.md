@@ -1,0 +1,1 @@
+- Wants apps they build to carry an independent identity — no name, brand, or author credit inherited from the source/upstream project it was rebuilt from (rejected keeping the original project's lineage in naming). Confidence: 0.65

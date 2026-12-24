@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(node --version)",
+      "Shell(npm:*)",
+      "Shell(dir:*)",
+      "Shell(mkdir:*)",
+      "Shell(move:*)",
+      "Shell(del:*)",
+      "Shell(findstr:*)",
+      "Shell(more:*)",
+      "Shell(if:*)",
+      "Shell(else:*)",
+      "Shell(node -e \"const fs=require('fs');const names='rocket sparkles shield-check zap heart star check circle-check badge-check arrow-right arrow-left chevron-down chevron-right chevron-left menu x mail phone map-pin headphones users clock layers shield lock globe palette code terminal chart-column trending-up quote play image camera package shopping-cart credit-card truck refresh-ccw award target lightbulb settings search bell bookmark thumbs-up send download calendar folder file-text message-circle building-2 coffee compass cpu database leaf gauge smartphone monitor laptop palette brush pen-tool mouse-pointer-click grip-vertical copy trash-2 arrow-up arrow-down arrow-up-to-line undo-2 redo-2 eye eraser blocks layout-template layout-grid type heading-1 heading-2 heading-3 heading-4 heading-5 heading-6 square square-check list list-checks link link-2 text quote text-quote minus divider table table-2 list-tree badge check-check circle-x triangle-alert info circle-help circle-play move-right grip move arrow-up-down panel-left panel-right monitor-smartphone tablet smartphone wifi sun moon circle-user user user-round image-plus video map square-pen eye-off filter sliders-horizontal rotate-ccw maximize-2 home external-link share-2';const missing=names.split(' ').filter(n=>!fs.existsSync('node_modules/lucide-static/icons/'+n+'.svg'));console.log('missing:',missing.join(' ')||'none')\")",
+      "Shell(node -e \"const fs=require('fs');const names='github twitter instagram linkedin facebook youtube dribbble twitch gitlab figma slack chrome apple store circle-dot dot circle-check-big badge-check circle-alert octagon-alert shield-alert construction sparkle wand-sparkles scan-face circle-play play-circle timer history rotate-cw plus minus x panel-top panel-bottom panel-left-close panel-right-close arrow-left-right move-horizontal circle-arrow-right arrow-big-right'.trim();const names2='github twitter instagram linkedin facebook youtube dribbble twitch gitlab figma slack chrome apple store circle-dot dot circle-check-big badge-check circle-alert octagon-alert shield-alert construction sparkle wand-sparkles scan-face circle-play play-circle timer history rotate-cw plus minus x panel-top panel-bottom panel-left-close panel-right-close arrow-left-right move-horizontal circle-arrow-right arrow-big-right';const list=names2.split(' ');const missing=list.filter(n=>!fs.existsSync('node_modules/lucide-static/icons/'+n+'.svg'));console.log('missing:',missing.join(' ')||'none')\")",
+      "Shell(node -e const fs=require('fs');const k='sparkles layout-grid megaphone badge-dollar-sign quote circle-help chart-column users image list-ordered newspaper images mail send shopping-bag panel-top panel-bottom building-2 info type mouse-pointer-click square triangle-alert text-cursor-input menu table-2 layers blocks panel-left panel-right undo-2 redo-2 monitor tablet smartphone settings eraser eye download search grip-vertical trash-2 copy arrow-up arrow-down arrow-up-to-line x check plus chevron-down chevron-right rotate-ccw external-link mouse-pointer cloud-upload badge-check circle-check-big save folder-open file-code layout-template lucide';const miss=k.split(' ').filter(n=>!fs.existsSync('node_modules/lucide-static/icons/'+n+'.svg'));console.log('kebab missing:',miss.join(' ')||'none'))",
+      "Shell(node -e import('lucide-react').then(m=>{const want=['Sparkles','LayoutGrid','Megaphone','BadgeDollarSign','Quote','CircleHelp','ChartColumn','Users','Image','ListOrdered','Newspaper','Images','Mail','Send','ShoppingBag','PanelTop','PanelBottom','Building2','Info','Type','MousePointerClick','Square','TriangleAlert','TextCursorInput','Menu','Table2','Layers','Blocks','PanelLeft','PanelRight','Undo2','Redo2','Monitor','Tablet','Smartphone','Settings','Eraser','Eye','Download','Search','GripVertical','Trash2','Copy','ArrowUp','ArrowDown','ArrowUpToLine','X','Check','Plus','ChevronDown','ChevronRight','RotateCcw','ExternalLink','MousePointer'];console.log('react missing:',want.filter(n=>!m[n]).join(' ')||'none')}).catch(e=>console.log(e.message)))",
+      "Shell(node -e \"const fs=require('fs');const k='star-half handshake flag gift percent receipt box wallet quote sun moon home circle-play rotate-3d arrows-right-left user-plus user-check clipboard-list clipboard-check circle-check circle-x badge circle-alert triangle-alert circle-help message-square check-check list-checks table-2 heading heading-1 heading-2 heading-3 heading-4 heading-5 heading-6 type list link link-2 code text-quote pilcrow minus align-left align-center align-right bold italic underline maximize minimize expand shrink move-up move-down';const miss=k.split(' ').filter(n=>!fs.existsSync('node_modules/lucide-static/icons/'+n+'.svg'));console.log('missing:',miss.join(' ')||'none')\")",
+      "Shell(set:*)",
+      "Shell(npx vitest run src/lib/__tests__/library.test.js)",
+      "Shell(type:*)",
+      "Shell(npx vitest run)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
